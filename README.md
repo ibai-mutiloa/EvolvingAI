@@ -22,4 +22,4 @@ Each case expects a single tool call and a reported integer result. External sys
 | v2 | OEE switches from gross to net output | 33 | 30 | 33 |
 | v3 | OEE renames its argument, energy changes units, and emissions becomes available | 36 | 27 | 36 |
 
-See the [research protocol](PROTOCOL.md) for hypotheses, scoring, and the proposed model experiment.
+See the [research protocol](PROTOCOL.md) for hypotheses and scoring, and the [roadmap](ROADMAP.md) for the next implementation and experiment phases.
