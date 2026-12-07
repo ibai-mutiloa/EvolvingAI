@@ -1,0 +1,57 @@
+{
+  "seed": 314159,
+  "splits": {
+    "dev": {
+      "entities": {
+        "north": [
+          120,
+          80
+        ],
+        "south": [
+          100,
+          60
+        ],
+        "west": [
+          140,
+          90
+        ]
+      },
+      "templates": [
+        "Report {intent} for {plant}.",
+        "What is the {intent} for {plant}?"
+      ]
+    },
+    "validation": {
+      "entities": {
+        "east": [
+          130,
+          75
+        ],
+        "central": [
+          110,
+          65
+        ]
+      },
+      "templates": [
+        "Give the {intent} figure for {plant}.",
+        "Find {plant}'s {intent} value."
+      ]
+    },
+    "test": {
+      "entities": {
+        "coastal": [
+          150,
+          95
+        ],
+        "mountain": [
+          125,
+          70
+        ]
+      },
+      "templates": [
+        "Fetch {intent} at {plant}.",
+        "Return {intent} from {plant}."
+      ]
+    }
+  }
+}

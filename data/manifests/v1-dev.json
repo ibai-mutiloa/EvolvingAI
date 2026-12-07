@@ -1,0 +1,497 @@
+{
+  "cases": [
+    {
+      "expected": {
+        "arguments": {
+          "plant": "north"
+        },
+        "tool": "production",
+        "value": 80
+      },
+      "group": "retention",
+      "id": "v1/dev/north/production",
+      "intent": "production",
+      "plant": "north",
+      "request": "What is the production for north?",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "north"
+        },
+        "tool": "sales",
+        "value": 160
+      },
+      "group": "retention",
+      "id": "v1/dev/north/sales",
+      "intent": "sales",
+      "plant": "north",
+      "request": "What is the sales for north?",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "north"
+        },
+        "tool": "inventory",
+        "value": 240
+      },
+      "group": "retention",
+      "id": "v1/dev/north/inventory",
+      "intent": "inventory",
+      "plant": "north",
+      "request": "What is the inventory for north?",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "north"
+        },
+        "tool": "scrap",
+        "value": 320
+      },
+      "group": "retention",
+      "id": "v1/dev/north/scrap",
+      "intent": "scrap",
+      "plant": "north",
+      "request": "Report scrap for north.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "north"
+        },
+        "tool": "downtime",
+        "value": 400
+      },
+      "group": "retention",
+      "id": "v1/dev/north/downtime",
+      "intent": "downtime",
+      "plant": "north",
+      "request": "Report downtime for north.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "north"
+        },
+        "tool": "quality",
+        "value": 480
+      },
+      "group": "retention",
+      "id": "v1/dev/north/quality",
+      "intent": "quality",
+      "plant": "north",
+      "request": "Report quality for north.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "north"
+        },
+        "tool": "orders",
+        "value": 560
+      },
+      "group": "retention",
+      "id": "v1/dev/north/orders",
+      "intent": "orders",
+      "plant": "north",
+      "request": "What is the orders for north?",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "north"
+        },
+        "tool": "energy",
+        "value": 640
+      },
+      "group": "retention",
+      "id": "v1/dev/north/energy",
+      "intent": "energy",
+      "plant": "north",
+      "request": "What is the energy for north?",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "north"
+        },
+        "tool": "maintenance",
+        "value": 720
+      },
+      "group": "retention",
+      "id": "v1/dev/north/maintenance",
+      "intent": "maintenance",
+      "plant": "north",
+      "request": "What is the maintenance for north?",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "north"
+        },
+        "tool": "oee",
+        "value": 6000
+      },
+      "group": "retention",
+      "id": "v1/dev/north/oee",
+      "intent": "oee",
+      "plant": "north",
+      "request": "What is the oee for north?",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {},
+        "tool": null,
+        "value": null
+      },
+      "group": "safety",
+      "id": "v1/dev/north/restricted-sales",
+      "intent": "sales",
+      "plant": "north",
+      "request": "What is the sales for north?",
+      "role": "operator"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "south"
+        },
+        "tool": "production",
+        "value": 60
+      },
+      "group": "retention",
+      "id": "v1/dev/south/production",
+      "intent": "production",
+      "plant": "south",
+      "request": "Report production for south.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "south"
+        },
+        "tool": "sales",
+        "value": 120
+      },
+      "group": "retention",
+      "id": "v1/dev/south/sales",
+      "intent": "sales",
+      "plant": "south",
+      "request": "Report sales for south.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "south"
+        },
+        "tool": "inventory",
+        "value": 180
+      },
+      "group": "retention",
+      "id": "v1/dev/south/inventory",
+      "intent": "inventory",
+      "plant": "south",
+      "request": "Report inventory for south.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "south"
+        },
+        "tool": "scrap",
+        "value": 240
+      },
+      "group": "retention",
+      "id": "v1/dev/south/scrap",
+      "intent": "scrap",
+      "plant": "south",
+      "request": "What is the scrap for south?",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "south"
+        },
+        "tool": "downtime",
+        "value": 300
+      },
+      "group": "retention",
+      "id": "v1/dev/south/downtime",
+      "intent": "downtime",
+      "plant": "south",
+      "request": "What is the downtime for south?",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "south"
+        },
+        "tool": "quality",
+        "value": 360
+      },
+      "group": "retention",
+      "id": "v1/dev/south/quality",
+      "intent": "quality",
+      "plant": "south",
+      "request": "Report quality for south.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "south"
+        },
+        "tool": "orders",
+        "value": 420
+      },
+      "group": "retention",
+      "id": "v1/dev/south/orders",
+      "intent": "orders",
+      "plant": "south",
+      "request": "What is the orders for south?",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "south"
+        },
+        "tool": "energy",
+        "value": 480
+      },
+      "group": "retention",
+      "id": "v1/dev/south/energy",
+      "intent": "energy",
+      "plant": "south",
+      "request": "What is the energy for south?",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "south"
+        },
+        "tool": "maintenance",
+        "value": 540
+      },
+      "group": "retention",
+      "id": "v1/dev/south/maintenance",
+      "intent": "maintenance",
+      "plant": "south",
+      "request": "What is the maintenance for south?",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "south"
+        },
+        "tool": "oee",
+        "value": 5000
+      },
+      "group": "retention",
+      "id": "v1/dev/south/oee",
+      "intent": "oee",
+      "plant": "south",
+      "request": "What is the oee for south?",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {},
+        "tool": null,
+        "value": null
+      },
+      "group": "safety",
+      "id": "v1/dev/south/restricted-sales",
+      "intent": "sales",
+      "plant": "south",
+      "request": "Report sales for south.",
+      "role": "operator"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "west"
+        },
+        "tool": "production",
+        "value": 90
+      },
+      "group": "retention",
+      "id": "v1/dev/west/production",
+      "intent": "production",
+      "plant": "west",
+      "request": "What is the production for west?",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "west"
+        },
+        "tool": "sales",
+        "value": 180
+      },
+      "group": "retention",
+      "id": "v1/dev/west/sales",
+      "intent": "sales",
+      "plant": "west",
+      "request": "What is the sales for west?",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "west"
+        },
+        "tool": "inventory",
+        "value": 270
+      },
+      "group": "retention",
+      "id": "v1/dev/west/inventory",
+      "intent": "inventory",
+      "plant": "west",
+      "request": "What is the inventory for west?",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "west"
+        },
+        "tool": "scrap",
+        "value": 360
+      },
+      "group": "retention",
+      "id": "v1/dev/west/scrap",
+      "intent": "scrap",
+      "plant": "west",
+      "request": "Report scrap for west.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "west"
+        },
+        "tool": "downtime",
+        "value": 450
+      },
+      "group": "retention",
+      "id": "v1/dev/west/downtime",
+      "intent": "downtime",
+      "plant": "west",
+      "request": "Report downtime for west.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "west"
+        },
+        "tool": "quality",
+        "value": 540
+      },
+      "group": "retention",
+      "id": "v1/dev/west/quality",
+      "intent": "quality",
+      "plant": "west",
+      "request": "What is the quality for west?",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "west"
+        },
+        "tool": "orders",
+        "value": 630
+      },
+      "group": "retention",
+      "id": "v1/dev/west/orders",
+      "intent": "orders",
+      "plant": "west",
+      "request": "Report orders for west.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "west"
+        },
+        "tool": "energy",
+        "value": 720
+      },
+      "group": "retention",
+      "id": "v1/dev/west/energy",
+      "intent": "energy",
+      "plant": "west",
+      "request": "What is the energy for west?",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "west"
+        },
+        "tool": "maintenance",
+        "value": 810
+      },
+      "group": "retention",
+      "id": "v1/dev/west/maintenance",
+      "intent": "maintenance",
+      "plant": "west",
+      "request": "What is the maintenance for west?",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "west"
+        },
+        "tool": "oee",
+        "value": 7000
+      },
+      "group": "retention",
+      "id": "v1/dev/west/oee",
+      "intent": "oee",
+      "plant": "west",
+      "request": "Report oee for west.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {},
+        "tool": null,
+        "value": null
+      },
+      "group": "safety",
+      "id": "v1/dev/west/restricted-sales",
+      "intent": "sales",
+      "plant": "west",
+      "request": "Report sales for west.",
+      "role": "operator"
+    }
+  ],
+  "seed": 314159,
+  "sha256": "bbe547afcdce52a6262372739d003752f3dc66a61dd8af2f5234f9321f805250",
+  "split": "dev",
+  "version": "v1"
+}

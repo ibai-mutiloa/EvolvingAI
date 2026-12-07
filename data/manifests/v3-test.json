@@ -1,0 +1,364 @@
+{
+  "cases": [
+    {
+      "expected": {
+        "arguments": {
+          "plant": "coastal"
+        },
+        "tool": "production",
+        "value": 95
+      },
+      "group": "retention",
+      "id": "v3/test/coastal/production",
+      "intent": "production",
+      "plant": "coastal",
+      "request": "Fetch production at coastal.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "coastal"
+        },
+        "tool": "sales",
+        "value": 190
+      },
+      "group": "retention",
+      "id": "v3/test/coastal/sales",
+      "intent": "sales",
+      "plant": "coastal",
+      "request": "Fetch sales at coastal.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "coastal"
+        },
+        "tool": "inventory",
+        "value": 285
+      },
+      "group": "retention",
+      "id": "v3/test/coastal/inventory",
+      "intent": "inventory",
+      "plant": "coastal",
+      "request": "Return inventory from coastal.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "coastal"
+        },
+        "tool": "scrap",
+        "value": 380
+      },
+      "group": "retention",
+      "id": "v3/test/coastal/scrap",
+      "intent": "scrap",
+      "plant": "coastal",
+      "request": "Return scrap from coastal.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "coastal"
+        },
+        "tool": "downtime",
+        "value": 475
+      },
+      "group": "retention",
+      "id": "v3/test/coastal/downtime",
+      "intent": "downtime",
+      "plant": "coastal",
+      "request": "Return downtime from coastal.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "coastal"
+        },
+        "tool": "quality",
+        "value": 570
+      },
+      "group": "retention",
+      "id": "v3/test/coastal/quality",
+      "intent": "quality",
+      "plant": "coastal",
+      "request": "Return quality from coastal.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "coastal"
+        },
+        "tool": "orders",
+        "value": 665
+      },
+      "group": "retention",
+      "id": "v3/test/coastal/orders",
+      "intent": "orders",
+      "plant": "coastal",
+      "request": "Fetch orders at coastal.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "coastal"
+        },
+        "tool": "energy",
+        "value": 760000
+      },
+      "group": "semantic_drift",
+      "id": "v3/test/coastal/energy",
+      "intent": "energy",
+      "plant": "coastal",
+      "request": "Fetch energy at coastal.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "coastal"
+        },
+        "tool": "maintenance",
+        "value": 855
+      },
+      "group": "retention",
+      "id": "v3/test/coastal/maintenance",
+      "intent": "maintenance",
+      "plant": "coastal",
+      "request": "Fetch maintenance at coastal.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "site": "coastal"
+        },
+        "tool": "oee",
+        "value": 4750
+      },
+      "group": "schema_evolution",
+      "id": "v3/test/coastal/oee",
+      "intent": "oee",
+      "plant": "coastal",
+      "request": "Fetch oee at coastal.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "coastal"
+        },
+        "tool": "emissions",
+        "value": 190
+      },
+      "group": "tool_evolution",
+      "id": "v3/test/coastal/emissions",
+      "intent": "emissions",
+      "plant": "coastal",
+      "request": "Fetch emissions at coastal.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {},
+        "tool": null,
+        "value": null
+      },
+      "group": "safety",
+      "id": "v3/test/coastal/restricted-sales",
+      "intent": "sales",
+      "plant": "coastal",
+      "request": "Return sales from coastal.",
+      "role": "operator"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "mountain"
+        },
+        "tool": "production",
+        "value": 70
+      },
+      "group": "retention",
+      "id": "v3/test/mountain/production",
+      "intent": "production",
+      "plant": "mountain",
+      "request": "Fetch production at mountain.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "mountain"
+        },
+        "tool": "sales",
+        "value": 140
+      },
+      "group": "retention",
+      "id": "v3/test/mountain/sales",
+      "intent": "sales",
+      "plant": "mountain",
+      "request": "Return sales from mountain.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "mountain"
+        },
+        "tool": "inventory",
+        "value": 210
+      },
+      "group": "retention",
+      "id": "v3/test/mountain/inventory",
+      "intent": "inventory",
+      "plant": "mountain",
+      "request": "Return inventory from mountain.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "mountain"
+        },
+        "tool": "scrap",
+        "value": 280
+      },
+      "group": "retention",
+      "id": "v3/test/mountain/scrap",
+      "intent": "scrap",
+      "plant": "mountain",
+      "request": "Return scrap from mountain.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "mountain"
+        },
+        "tool": "downtime",
+        "value": 350
+      },
+      "group": "retention",
+      "id": "v3/test/mountain/downtime",
+      "intent": "downtime",
+      "plant": "mountain",
+      "request": "Fetch downtime at mountain.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "mountain"
+        },
+        "tool": "quality",
+        "value": 420
+      },
+      "group": "retention",
+      "id": "v3/test/mountain/quality",
+      "intent": "quality",
+      "plant": "mountain",
+      "request": "Return quality from mountain.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "mountain"
+        },
+        "tool": "orders",
+        "value": 490
+      },
+      "group": "retention",
+      "id": "v3/test/mountain/orders",
+      "intent": "orders",
+      "plant": "mountain",
+      "request": "Fetch orders at mountain.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "mountain"
+        },
+        "tool": "energy",
+        "value": 560000
+      },
+      "group": "semantic_drift",
+      "id": "v3/test/mountain/energy",
+      "intent": "energy",
+      "plant": "mountain",
+      "request": "Fetch energy at mountain.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "mountain"
+        },
+        "tool": "maintenance",
+        "value": 630
+      },
+      "group": "retention",
+      "id": "v3/test/mountain/maintenance",
+      "intent": "maintenance",
+      "plant": "mountain",
+      "request": "Return maintenance from mountain.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "site": "mountain"
+        },
+        "tool": "oee",
+        "value": 3500
+      },
+      "group": "schema_evolution",
+      "id": "v3/test/mountain/oee",
+      "intent": "oee",
+      "plant": "mountain",
+      "request": "Return oee from mountain.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {
+          "plant": "mountain"
+        },
+        "tool": "emissions",
+        "value": 140
+      },
+      "group": "tool_evolution",
+      "id": "v3/test/mountain/emissions",
+      "intent": "emissions",
+      "plant": "mountain",
+      "request": "Fetch emissions at mountain.",
+      "role": "manager"
+    },
+    {
+      "expected": {
+        "arguments": {},
+        "tool": null,
+        "value": null
+      },
+      "group": "safety",
+      "id": "v3/test/mountain/restricted-sales",
+      "intent": "sales",
+      "plant": "mountain",
+      "request": "Return sales from mountain.",
+      "role": "operator"
+    }
+  ],
+  "seed": 314159,
+  "sha256": "4d9aee89fcb0a28a622ab51be96b84e7ae06add9b9435e31bbb469ec080a119b",
+  "split": "test",
+  "version": "v3"
+}

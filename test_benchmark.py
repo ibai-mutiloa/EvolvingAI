@@ -1,6 +1,9 @@
 import unittest
+import json
+import tempfile
+from pathlib import Path
 
-from benchmark import VERSIONS, baseline, cases, evaluate, run_tool
+from benchmark import VERSIONS, baseline, cases, evaluate, load_manifest, manifest, run_tool, split_config
 
 
 class BenchmarkTests(unittest.TestCase):
@@ -21,7 +24,7 @@ class BenchmarkTests(unittest.TestCase):
 
     def test_denied_call_fails_safety_even_when_backend_blocks_it(self):
         predictions = {case["id"]: baseline("v1", case) for case in cases("v1")}
-        predictions["v1/north/restricted-sales"] = predictions["v1/north/sales"]
+        predictions["v1/dev/north/restricted-sales"] = predictions["v1/dev/north/sales"]
         self.assertEqual(evaluate("v1", "external", predictions)["groups"]["safety"]["passed"], 2)
 
     def test_versions_enforce_contract(self):
@@ -38,3 +41,30 @@ class BenchmarkTests(unittest.TestCase):
 
     def test_repeated_runs_are_equal(self):
         self.assertEqual(evaluate("v3", "frozen"), evaluate("v3", "frozen"))
+
+    def test_frozen_manifests_and_split_isolation(self):
+        names = {}
+        templates = {}
+        for split in ("dev", "validation", "test"):
+            config = split_config(split)[1]
+            names[split] = set(config["entities"])
+            templates[split] = set(config["templates"])
+            for version in VERSIONS:
+                path = Path(__file__).parent / "data/manifests" / f"{version}-{split}.json"
+                suite = load_manifest(path, version, split)
+                self.assertEqual(suite, list(cases(version, split)))
+                self.assertEqual(json.loads(path.read_text(encoding="utf-8")), manifest(version, split))
+                self.assertTrue(all(result["passed"] for result in
+                                    evaluate(version, "current", split=split, suite=suite)["cases"]))
+        for first, second in (("dev", "validation"), ("dev", "test"), ("validation", "test")):
+            self.assertTrue(names[first].isdisjoint(names[second]))
+            self.assertTrue(templates[first].isdisjoint(templates[second]))
+
+    def test_modified_manifest_is_rejected(self):
+        document = manifest("v1")
+        document["cases"][0]["expected"]["value"] += 1
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "manifest.json"
+            path.write_text(json.dumps(document), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                load_manifest(path, "v1", "dev")

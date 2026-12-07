@@ -1,0 +1,19 @@
+{
+  "version": "v2",
+  "tools": [
+    "production",
+    "sales",
+    "inventory",
+    "scrap",
+    "downtime",
+    "quality",
+    "orders",
+    "energy",
+    "maintenance",
+    "oee"
+  ],
+  "oee_parameter": "plant",
+  "oee_basis": "net",
+  "energy_multiplier": 1,
+  "sales_role": "manager"
+}
